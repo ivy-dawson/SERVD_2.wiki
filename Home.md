@@ -19,5 +19,6 @@ There doesn't currently exist an efficient method for volunteer organizations to
 6. Have a “Previous Events” list for events of each organization that have already happened 
        -
 
-
+## Diagram
+![](docs/Proto Diagram.png)
 
