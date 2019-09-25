@@ -20,5 +20,5 @@ There doesn't currently exist an efficient method for volunteer organizations to
        -
 
 ## Diagram
-![](docs/Proto Diagram.png)
+![](https://github.com/Brian-Dawson/SERVD_2/blob/master/docs/Proto%20Diagram.png)
 
