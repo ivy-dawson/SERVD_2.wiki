@@ -5,7 +5,9 @@ There doesn't currently exist an efficient method for volunteer organizations to
 
 ## Objectives
 1. Implement sign up feature for students/create event feature for organizers
-       -This feature would allow for the events that the website is based off of to be posted and signed up for by various volunteers
+
+        This feature would allow for the events that the website is based off of to be posted and signed up for by various volunteers
+
 2. Allow organization to view roster of who has signed up for an event
        -Organizations can get a headcount of who is attending and possibly reach out to those participants
 3. Implement about me/contact page for organizations
@@ -16,4 +18,7 @@ There doesn't currently exist an efficient method for volunteer organizations to
        -This will allow students/volunteers to hear about upcoming events from their favorite organizations; they will also have the option to be notified 7 days, 3 days, 1 day, etc. in advance 
 6. Have a “Previous Events” list for events of each organization that have already happened 
        -
+
+![](https://imgur.com/a/cChM6AX)
+
 
