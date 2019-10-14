@@ -51,12 +51,12 @@ Raj: ”Absolutely - the ability for volunteers to sign up and organizations to 
 We do not believe there will be too many legal issues within the SERVD software. If there ever comes a feature where organizers or volunteers of the organization can communicate with students/volunteers of a specific event, there is a possibility of inappropriate and/or malicious messages. Maybe the legality or validity of various non-profit organizations can come into play. Another consideration is injuries or problems that occur while a user is volunteering, but the liability in that situation would be placed on the organization, not the software. 
 Raj: ”Another reason why I prefer organizations and volunteers to communicate via email rather than through SERVD itself. I agree that incidents that occur in-person is between the organization and the volunteer.”
 
-Use Case Diagram: 
+## Use Case Diagram: 
 
 
-## Use Case Descriptions
+# Use Case Descriptions
  
-### Use Case
+## Use Case
 View roster of an event
 ### Purpose
 The organization should be able to view the names of the volunteers who have signed up for a specific event. 
@@ -77,7 +77,7 @@ Use the students TCNJ ID to differentiate them
 ### Open Issues
 How long are these rosters stored in the system?
 
-### Use Case
+## Use Case
 Create and edit events for the calendar
 ### Purpose
 The organization wants to provide easy access to information about the event and allow for students to easily see the event within the context of other events and within a calendar. 
@@ -99,7 +99,7 @@ Check the event’s time and location against other events that are happening an
 ### Open Issues
 How to solve time conflicts with events within the organization and in the overall website
 
-### Use Case
+## Use Case
 Delete event from the calendar
 ### Purpose
 The organization wants to delete an event 
@@ -120,7 +120,7 @@ These events will be archived and will not appear in the calendar after they hav
 How to contact the volunteers about the deletion of an event, the minimum amount of time required before an event will not be allowed to be deleted (i.e. an event cannot be deleted the day before it happens → too short of notice for students)
 
 
-### Use Case
+## Use Case
 Categorize Events (tags)
 ### Purpose
 The organization can tag its events with keywords that users or volunteers can use to help filter their results when they search for an event
@@ -138,7 +138,7 @@ This is allowed, although we feel like this is not recommended since it will be 
 ### Open Issues
 What are the tags that are going to be included in the list? → examples of events?
 
-### Use Case
+## Use Case
 Upload Waiver
 ### Purpose
 The organization can upload a waiver for a specific event and then allow volunteers to download the waiver.
@@ -156,7 +156,7 @@ The website will tell the organization that the waiver isn’t in the correct fi
 ### Open Issues
 What file formats should be allowed? 
 
-Analysis Class Diagram:
+## Analysis Class Diagram:
 
 
 ## Security Requirements and Features
