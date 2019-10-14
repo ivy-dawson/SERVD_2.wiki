@@ -51,7 +51,7 @@ Raj: ”Absolutely - the ability for volunteers to sign up and organizations to 
 We do not believe there will be too many legal issues within the SERVD software. If there ever comes a feature where organizers or volunteers of the organization can communicate with students/volunteers of a specific event, there is a possibility of inappropriate and/or malicious messages. Maybe the legality or validity of various non-profit organizations can come into play. Another consideration is injuries or problems that occur while a user is volunteering, but the liability in that situation would be placed on the organization, not the software. 
 Raj: ”Another reason why I prefer organizations and volunteers to communicate via email rather than through SERVD itself. I agree that incidents that occur in-person is between the organization and the volunteer.”
 
-## Use Case Diagram: 
+## Use Case Diagram
 ![](https://github.com/Brian-Dawson/SERVD_2/blob/master/docs/Use%20Case%20ServD%20CELR.png)
 
 # Use Case Descriptions
