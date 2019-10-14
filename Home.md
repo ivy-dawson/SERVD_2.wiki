@@ -52,7 +52,7 @@ We do not believe there will be too many legal issues within the SERVD software.
 Raj: ”Another reason why I prefer organizations and volunteers to communicate via email rather than through SERVD itself. I agree that incidents that occur in-person is between the organization and the volunteer.”
 
 ## Use Case Diagram: 
-
+![](https://github.com/Brian-Dawson/SERVD_2/blob/master/docs/Use%20Case%20ServD%20CELR.png)
 
 # Use Case Descriptions
  
@@ -156,8 +156,8 @@ The website will tell the organization that the waiver isn’t in the correct fi
 ### Open Issues
 What file formats should be allowed? 
 
-## Analysis Class Diagram:
-
+## Analysis Class Diagram
+![](https://github.com/Brian-Dawson/SERVD_2/blob/master/docs/Stage%20III%20Class%20Diagram.png)
 
 ## Security Requirements and Features
 Keep the information/profile of students and volunteers separate and private from other students, volunteers and the organization of a specific event. 
